@@ -6,7 +6,7 @@ Computer Science student at Polytechnic University of the Philippines (PUP Manil
 
 - 👤 **Name:** Mark James Bueno Brase (`he/him`)
 - 🎓 **Education:** Computer Science student at PUP Manila (Polytechnic University of the Philippines)
-- 📍 **Location:** Malabon, Manila, Philippines
+- 📍 **Location:** Dasmariñas, Cavite, Philippines
 
 ## Languages
 
@@ -17,8 +17,6 @@ Computer Science student at Polytechnic University of the Philippines (PUP Manil
 
 ## Contact
 
+- **Email:** [brasemark15@gmail.com](mailto:brasemark15@gmail.com)
+- **LinkedIn:** [Mark James Brase](https://www.linkedin.com/in/mark-james-brase-8328231ba/)
 - **GitHub:** [@MarkBrase15](https://github.com/MarkBrase15)
-<!-- TODO: Add confirmed email, LinkedIn, or other social links below once ready
-- **Email:** your.email@example.com
-- **LinkedIn:** https://www.linkedin.com/in/your-handle
--->
