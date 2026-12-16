@@ -1,6 +1,6 @@
 # Hi, I'm Mark James Bueno Brase 👋
 
-Computer Science student at Polytechnic University of the Philippines (PUP Manila).
+3rd Year Computer Science student at Polytechnic University of the Philippines (PUP Manila).
 
 ## About Me
 
